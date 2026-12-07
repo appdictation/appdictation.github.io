@@ -14,6 +14,8 @@ a { color: #c23c00; }
 }
 /* súgó (help*.html, tools/sugo_web.py) */
 .sugo h2 { margin-top: 36px; }
+.sugo h3 { margin: 26px 0 8px; font-size: 1.08rem; }
+.sugo img.kepernyo { display: block; max-width: 100%; height: auto; margin: 10px 0 14px; border: 1px solid #e4e0da; border-radius: 4px; }
 .sugo li { margin: 3px 0; }
 .sugo code { background: #efece7; padding: 1px 5px; border-radius: 3px; font-size: .92em; }
 .tabla { overflow-x: auto; margin: 12px 0; }
