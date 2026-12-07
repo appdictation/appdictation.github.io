@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dictation – súgó</title>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main class="sugo">
+<p class="nyelvek"><a href="index.html">Kezdőlap</a> &nbsp;|&nbsp; <a href="help.html">English</a> · <a href="help-de.html">Deutsch</a> · <b>Magyar</b></p>
+<h1>Dictation – súgó</h1>
+<p>A Dictation a beszédedből tiszta szöveget készít, kijavítja a kijelölt szöveget, és összefoglalót ír a megbeszélésekről. Van Windows- és Android-változata, a kettő ugyanazt tudja, csak máshogy indítod.</p>
+<h2>1. Első lépések: a kulcsok</h2>
+<p>Az app a saját kulcsaiddal dolgozik. Így nincs köztes szerver, és csak azt fizeted, amit ténylegesen használsz. Egyszer kell beállítani, utána nem kell vele foglalkozni.</p>
+<div class="tabla"><table>
+<tr><th>Kulcs</th><th>Mire kell</th><th>Hol kapod</th></tr>
+<tr><td><b>Groq</b></td><td>a beszéd leírása (diktálás, felvételek)</td><td><a href="https://console.groq.com/keys">console.groq.com/keys</a></td></tr>
+<tr><td><b>Anthropic</b></td><td>javítás, rendbetétel, összefoglalók (Claude)</td><td><a href="https://console.anthropic.com">console.anthropic.com</a></td></tr>
+<tr><td><b>ElevenLabs</b> (nem kötelező)</td><td>a személyes megbeszélésen a beszélők szétválasztása</td><td><a href="https://elevenlabs.io">elevenlabs.io</a> → API Keys</td></tr>
+</table></div>
+<p><b>Így add meg:</b></p>
+<ol>
+<li>Regisztrálj a szolgáltató oldalán, és hozz létre egy API-kulcsot.
+</li>
+<li>Másold ki a kulcsot.
+</li>
+<li>Az appban nyisd meg a <b>Beállításokat</b>, és illeszd be a kulcsot a megfelelő mezőbe.
+<ul>
+<li>Windows: tálcaikon → Beállítások. Első induláskor magától megnyílik.</li>
+<li>Android: főképernyő → Beállítások → <b>Beillesztés</b> a kulcs mellett. A <b>Kulcs létrehozása</b> link a szolgáltató oldalára visz.</li>
+</ul>
+</li>
+</ol>
+<p><b>Mennyibe kerül?</b> A diktálás és a javítás szövegenként a cent töredéke. Az Anthropicnál előre fel kell tölteni egy kis egyenleget. Egy órányi megbeszélés leírása néhány tized dollár. Az app a főképernyőn mutatja, mennyit költöttél ebben a hónapban (becslés).</p>
+<h2>2. Diktálás</h2>
+<p>Beszélsz, és a szöveg rendbe téve ott jelenik meg, ahol szükséged van rá.</p>
+<p><b>Windows</b></p>
+<ol>
+<li>Kattints oda, ahová írni szeretnél (mail, Word, chat, bármi).
+</li>
+<li>Tartsd lenyomva a <b>Ctrl+Alt+Szóköz</b> billentyűt, és beszélj.
+</li>
+<li>Engedd el: pár másodperc múlva a szöveg beíródik.
+</li>
+</ol>
+<ul>
+<li>Hosszabb szöveghez a Beállításokban átállíthatod <b>be-ki kapcsolásra</b>: egyszer megnyomod az indításhoz, még egyszer a befejezéshez.
+</li>
+<li>Ha a diktálás közben a <b>Shift</b> is le van nyomva, vagy a végén azt mondod: „javítás”, a szöveg a javítóablakba kerül, ahol átnézheted vagy lefordíthatod.
+</li>
+<li>Az utolsó diktálásaidat a főablakban vagy a tálcamenüben (Utolsó diktálások) találod, ha valami nem íródott be.
+</li>
+</ul>
+<p><b>Android</b></p>
+<ol>
+<li>Egyszer: húzd le kétszer az értesítési sávot, koppints a ceruzára, és húzd a <b>Diktálás</b> csempét a gyorsgombok közé.
+</li>
+<li>Koppints a csempére, beszélj, majd koppints a <b>Kész</b> gombra.
+</li>
+<li>A szöveg a javítóablakban nyílik meg. <b>Másolás</b>, és illeszd be, ahová kell.
+</li>
+</ol>
+<h2>3. Szöveg javítása</h2>
+<p>Helyesírás, nyelvtan és stílus: magyarul, németül, angolul és más nyelveken is.</p>
+<p><b>Windows:</b> jelöld ki a szöveget, és nyomd meg ugyanazt a billentyűt, mint a diktálásnál (<b>Ctrl+Alt+Szóköz</b>). Ha van kijelölés, a program nem diktál, hanem javít.</p>
+<p><b>Android:</b> jelöld ki a szöveget bármelyik appban, és a felugró menüben (vagy a ⋮ alatt) válaszd a <b>Javítás</b> pontot.<br>
+Ahol ez a menüben nem jelenik meg (Gmail, Messenger, Slack): jelöld ki és másold a szöveget, koppints a <b>Javítás (vágólap)</b> csempére, majd a <b>Másolás</b> után illeszd be.</p>
+<p><b>A javítóablakban</b></p>
+<ul>
+<li>A változások színesen látszanak, a javított szöveg szerkeszthető.
+</li>
+<li><b>Csere</b> (Enter): a javított szöveg a kijelölés helyére kerül. <b>Másolás</b>: vágólapra. <b>Mégse</b> (Esc): nem változik semmi.
+</li>
+<li><b>Fordítás:</b> Magyarra, Németre, Angolra.
+</li>
+<li><b>Stílus:</b> Formálisabb, Közvetlenebb, Rövidebb.
+</li>
+<li><b>Saját kérés:</b> írd be, mit szeretnél, például „tegeződve” vagy „udvariasabb elutasítás”.
+</li>
+</ul>
+<h2>4. Megbeszélés felvétele</h2>
+<p>A felvétel végén az app leírja, ki mit mondott, és protokollt készít: összefoglaló, döntések, teendők.</p>
+<p><b>Felvétel előtt kérd mindenki beleegyezését.</b></p>
+<p><b>Háromféle felvétel van:</b></p>
+<div class="tabla"><table>
+<tr><th></th><th>Mit vesz fel</th><th>Mikor</th></tr>
+<tr><td><b>Személyes megbeszélés</b></td><td>a mikrofont, a beszélőket szétválasztja</td><td>egy asztalnál ültök</td></tr>
+<tr><td><b>Online megbeszélés</b> (csak Windows)</td><td>a mikrofont és a gép hangját</td><td>Teams, Zoom a gépen</td></tr>
+<tr><td><b>Hangjegyzet</b></td><td>csak téged</td><td>gyors jegyzet, ötlet, teendők</td></tr>
+</table></div>
+<p><b>Windows:</b> a főablakban válaszd ki a felvétel fajtáját, vagy nyomd meg az <b>Alt+Caps Lock</b> billentyűt, majd 1 = online, 2 = személyes, 3 = jegyzet. Leállítás: ugyanaz a billentyű, vagy a <b>Leállítás</b> gomb. Hosszabb csend után a felvétel magától leáll.</p>
+<p><b>Android:</b> a főképernyőn koppints a <b>Személyes megbeszélés</b> vagy a <b>Hangjegyzet</b> gombra. A felvétel kikapcsolt képernyővel is folytatódik, és az értesítésből is leállítható.</p>
+<p><b>Utána:</b></p>
+<ol>
+<li>Az app leírja a felvételt. Egy órás megbeszélésnél ez pár percig tart, az ablak közben bezárható.
+</li>
+<li><b>Kik beszéltek?</b> Adj nevet a beszélőknek. A ▶ gombbal belehallgathatsz. Az app az átiratból nevet is javasol, a „?” jelűeket ellenőrizd. Ha egy embert kettébontott, írd mindkettőhöz ugyanazt a nevet.
+</li>
+<li><b>Protokoll készítése:</b> elkészül az összefoglaló. A <b>Mailbe másolás</b> gombbal formázva a vágólapra kerül, és egy mailbe beilleszthető.
+</li>
+</ol>
+<p>Ha utólag derül ki, hogy egy név rossz: nyisd meg a protokollt, és válaszd a <b>Résztvevők javítása</b> pontot. A protokoll a javított nevekkel újra elkészül.</p>
+<p>Tipp: a Beállításokban add meg a <b>Saját nevedet</b>. Így a protokoll tudja, ki vagy.</p>
+<h2>5. Hívás felvétele (Android)</h2>
+<p>Telefon- vagy Teams-hívás közben az Android nem enged más appot felvenni. A megoldás:</p>
+<ol>
+<li>Kapcsold be a hívásrögzítést a Telefon appban (Samsung: Telefon → Beállítások → Hívások rögzítése).
+</li>
+<li>A hívás után a Dictation főképernyőjén koppints a <b>Hívásfelvétel átvétele</b> gombra.
+</li>
+<li>Innen minden ugyanúgy megy, mint egy személyes megbeszélésnél.
+</li>
+</ol>
+<p>Bármilyen más hangfájlt is feldolgozhatsz: oszd meg a Dictationnel, vagy válaszd a <b>Hangfájl kiválasztása</b> pontot.</p>
+<h2>6. Korábbi megbeszélések</h2>
+<p>A főképernyőn a <b>Megbeszélések és jegyzetek</b> alatt minden protokoll megvan, kereséssel együtt.<br>
+Egy vagy több protokollt kijelölhetsz, és egyben mailbe másolhatod őket (Androidon közvetlenül el is küldheted).</p>
+<h2>7. Google Drive (nem kötelező)</h2>
+<p>Ha bekapcsolod, a protokollok a saját Drive-od <b>Meetings</b> mappájába is felkerülnek. Így ami a telefonon készült, a gépen is megvan, és fordítva.</p>
+<ul>
+<li>A szótár, a saját név, a nyelv és a modell a két eszközön szinkronban marad.
+</li>
+<li>A költség minden eszközről összeadódik.
+</li>
+<li>Az app csak a saját fájljait látja a Drive-on, mást nem.
+</li>
+</ul>
+<p>Bekapcsolás: Beállítások → <b>Google Drive csatlakoztatása</b>, utána jelentkezz be a Google-fiókoddal. Ugyanitt le is választhatod.</p>
+<h2>8. Hasznos beállítások</h2>
+<ul>
+<li><b>Nyelv:</b> melyik nyelven diktálsz. Ha többet jelölsz be, az app mindegyiken leírja, és a legbiztosabbat tartja meg.
+</li>
+<li><b>Saját szótár:</b> nevek és szakszavak, soronként egy. Példák:
+<ul>
+<li><code>Keyclock → Keycloak</code>: ezt rendszeresen félrehallja, így javítja.</li>
+<li><code>Lena = Magdalena Schneidhofer</code>: a kettő ugyanaz a személy.</li>
+<li><code>(zárójelben)</code>: magyarázat a Claude-nak.</li>
+</ul>
+</li>
+<li><b>Claude-modell:</b> Opus = a legjobb minőség, Sonnet = gyorsabb és olcsóbb, Haiku = a leggyorsabb és a legolcsóbb.
+</li>
+<li><b>Világos vagy sötét mód</b>, és az app nyelve: magyar, német, angol.
+</li>
+<li>Windows: <b>indítás a Windows-szal</b>, hangjelzés a felvétel elején és végén, saját billentyűparancsok.
+</li>
+</ul>
+<h2>9. Adatok és adatvédelem</h2>
+<ul>
+<li>A hangot a Groq (és ha megadtad, az ElevenLabs), a szöveget az Anthropic dolgozza fel, a te kulcsoddal.
+</li>
+<li>Nincs saját szerverünk, reklám és követés sincs. A te adataidból semmit nem kapunk meg.
+</li>
+<li>A protokollok a készüléken maradnak, és ha bekapcsoltad, a saját Drive-odra kerülnek.
+</li>
+<li>Részletek: <a href="https://appdictation.github.io/privacy.html">appdictation.github.io/privacy.html</a>
+</li>
+</ul>
+<h2>10. Ha valami nem működik</h2>
+<div class="tabla"><table>
+<tr><th>Mit látsz</th><th>Mit tegyél</th></tr>
+<tr><td>„Nincs megadva … API-kulcs” vagy „A kulcs érvénytelen”</td><td>Beállítások: másold be újra a kulcsot, szóköz nélkül.</td></tr>
+<tr><td>„Az Anthropic-kulcsnak nincs jogosultsága”</td><td>Az Anthropic-fiókon elfogyott az egyenleg, töltsd fel.</td></tr>
+<tr><td>„Nem hallottam beszédet”</td><td>Nézd meg, nincs-e némítva a mikrofon (Windows hangbeállítás, Androidon a Gyorsbeállítások → Mikrofon-hozzáférés).</td></tr>
+<tr><td>Windows: a billentyű nem csinál semmit</td><td>Néhány rendszergazdaként futó programban (pl. admin PowerShell) nem működik. Máshol próbáld ki, és nézd meg, fut-e az app a tálcán (a ^ nyíl alatt).</td></tr>
+<tr><td>„Túl sok kérés”</td><td>Várj pár másodpercet, és próbáld újra.</td></tr>
+<tr><td>„A Google Drive-kapcsolat lejárt”</td><td>Beállítások → Google Drive → csatlakoztasd újra.</td></tr>
+<tr><td>A beszélők nincsenek szétválasztva</td><td>Ehhez ElevenLabs-kulcs kell (Beállítások).</td></tr>
+</table></div>
+<p>Kérdés vagy hiba: <b><a href="mailto:appdictation@gmail.com">appdictation@gmail.com</a></b></p>
+</main>
+</body>
+</html>

@@ -12,3 +12,16 @@ a { color: #c23c00; }
   a { color: #ff8a52; }
   .nyelvek, .datum { color: #a19d97; }
 }
+/* súgó (help*.html, tools/sugo_web.py) */
+.sugo h2 { margin-top: 36px; }
+.sugo li { margin: 3px 0; }
+.sugo code { background: #efece7; padding: 1px 5px; border-radius: 3px; font-size: .92em; }
+.tabla { overflow-x: auto; margin: 12px 0; }
+.sugo table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+.sugo th, .sugo td { text-align: left; vertical-align: top; padding: 7px 10px; border-bottom: 1px solid #e4e0da; }
+.sugo th { font-weight: 600; background: #f1eee9; }
+@media (prefers-color-scheme: dark) {
+  .sugo code { background: #2a2826; }
+  .sugo th { background: #22201e; }
+  .sugo th, .sugo td { border-color: #34312d; }
+}
